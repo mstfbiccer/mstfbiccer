@@ -1,6 +1,23 @@
-<h1 align="center">Hi 👋, I'm Mustafa</h1>
+# Hi, I'm Mustafa
 
-### My Latest Blog Posts on Medium :pencil:
+I'm an AI engineer and tech lead. I build LLM applications: chatbots, agents, MCP servers and the interfaces people use to test them. I came to AI from frontend and have been writing software for 12 years. I also teach it to developers and teams.
+
+## Working on
+
+**[Parkur](https://github.com/mstfbiccer/parkur)** is a free, open source desktop app that runs several language models through the same tests, so you can see which one works for you. It supports cloud APIs, local models and Hugging Face models on Colab, with ready-made test sets in English and Turkish. You can also use it from a terminal, in CI or over MCP.
+
+[Website](https://mstfbiccer.github.io/parkur/) · [Contributing](https://github.com/mstfbiccer/parkur/blob/main/CONTRIBUTING.md)
+
+## Tech stack
+
+| | |
+|---|---|
+| **AI** | LLM APIs, agents, MCP, embeddings, model evaluation, Hugging Face, Ollama, LiteLLM |
+| **Backend** | Python, FastAPI, Node.js, Elasticsearch |
+| **Frontend** | TypeScript, React, Next.js, Vite, Tailwind CSS |
+| **Platform and automation** | AWS, OpenShift, GitHub Actions, n8n |
+
+## Latest posts on Medium (in Turkish)
 
 <!-- BLOG-POST-LIST:START -->
 - [Yapay Zekanın Türkçesini Düzelten Bir Skill Denedim](https://mstfbiccer.medium.com/yapay-zek%C3%A2n%C4%B1n-t%C3%BCrk%C3%A7esini-d%C3%BCzelten-bir-skill-denedim-cef9a7c4be97?source=rss-b15fb8901506------2)
@@ -10,32 +27,6 @@
 - [Claude Cowork’ü Test Ettim](https://mstfbiccer.medium.com/claude-cowork%C3%BC-test-ettim-rastgele-bir-excel-dosyas%C4%B1yla-0459a69228cb?source=rss-b15fb8901506------2)
 <!-- BLOG-POST-LIST:END -->
 
+## Contact
 
-## My Tech Stack :hammer_and_wrench:
-
-![HTML5](https://img.shields.io/badge/-HTML5-%23E44D27?style=flat-square&logo=html5&logoColor=ffffff)
-![CSS3](https://img.shields.io/badge/-CSS3-%231572B6?style=flat-square&logo=css3)
-![JavaScript](https://img.shields.io/badge/-JavaScript-%23F7DF1C?style=flat-square&logo=javascript&logoColor=000000&labelColor=%23F7DF1C&color=%23FFCE5A)
-![TypeScript](https://img.shields.io/badge/-TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-![AngularJS](https://img.shields.io/badge/-AngularJS-%23F05032?style=flat-square&logo=angularjs)
-![React](https://img.shields.io/badge/-React-%23282C34?style=flat-square&logo=react)
-![Redux](https://img.shields.io/badge/-Redux-%23282C34?style=flat-square&logo=redux)
-![NextJS](https://img.shields.io/badge/-NextJS-%23282C34?style=flat-square&logo=next.js)
-![jQuery](https://img.shields.io/badge/-jQuery-1D6BB0?style=flat-square&logo=jquery)
-![ChartJS](https://img.shields.io/badge/-Chart_JS-fdfdfd?style=flat-square&logo=chart.js)
-
-![Less](https://img.shields.io/badge/-Less-%231d365d?style=flat-square&logo=less&logoColor=ffffff)
-![Sass](https://img.shields.io/badge/-Sass-%23CC6699?style=flat-square&logo=sass&logoColor=ffffff)
-![Stylus](https://img.shields.io/badge/-Stylus-%23333333?style=flat-square&logo=stylus)
-![Material UI](https://img.shields.io/badge/-Material_UI-%23071B2E?style=flat-square&logo=materialui&logoColor=0071E2)
-
-![Webpack](https://img.shields.io/badge/-Webpack-%232C3A42?style=flat-square&logo=webpack)
-![ESlint](https://img.shields.io/badge/-ESLint-%234B32C3?style=flat-square&logo=eslint)
-![Git](https://img.shields.io/badge/-Git-%23F05032?style=flat-square&logo=git&logoColor=%23ffffff)
-![GitHub](https://img.shields.io/badge/-GitHub-%232C3A42?style=flat-square&logo=github)
-
-## Contact to Me 💬
-
-<p align="left">
-<a href="https://linkedin.com/in/mstfbiccer" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mstfbiccer" height="30" width="40" /></a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/mstfbiccer/) · [Medium](https://mstfbiccer.medium.com/)
